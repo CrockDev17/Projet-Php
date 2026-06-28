@@ -1,0 +1,8 @@
+{
+    "name": "projet7/gestion-vente-voiture",
+    "description": "Application de gestion de vente de voiture (PHP/MySQL)",
+    "require": {
+        "php": ">=7.4",
+        "dompdf/dompdf": "^2.0"
+    }
+}
