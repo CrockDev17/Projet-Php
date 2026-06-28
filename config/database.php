@@ -29,6 +29,7 @@ function getConnexion(): PDO
             die("Erreur de connexion à la base de données : " . $e->getMessage());
         }
     }
+    
 
     return $pdo;
 }
